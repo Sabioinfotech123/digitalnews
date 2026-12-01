@@ -12,4 +12,5 @@ export const navigation = {
   profile: 'ప్రొఫైల్',
   bookmarks: 'బుక్‌మార్కులు',
   admin: 'అడ్మిన్',
+  aiAssistant: 'AI లీగల్ అసిస్టెంట్',
 } as const

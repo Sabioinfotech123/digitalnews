@@ -1,5 +1,6 @@
 import type { SupportedLanguage } from '@/config/app'
 import { admin as enAdmin } from '@/locales/en/admin'
+import { aiAssistant as enAiAssistant } from '@/locales/en/aiAssistant'
 import { auth as enAuth } from '@/locales/en/auth'
 import { blogs as enBlogs } from '@/locales/en/blogs'
 import { bookmarks as enBookmarks } from '@/locales/en/bookmarks'
@@ -13,6 +14,7 @@ import { speech as enSpeech } from '@/locales/en/speech'
 import { shorts as enShorts } from '@/locales/en/shorts'
 import { videos as enVideos } from '@/locales/en/videos'
 import { admin as teAdmin } from '@/locales/te/admin'
+import { aiAssistant as teAiAssistant } from '@/locales/te/aiAssistant'
 import { auth as teAuth } from '@/locales/te/auth'
 import { blogs as teBlogs } from '@/locales/te/blogs'
 import { bookmarks as teBookmarks } from '@/locales/te/bookmarks'
@@ -41,6 +43,7 @@ const catalogs = {
     share: enShare,
     speech: enSpeech,
     admin: enAdmin,
+    aiAssistant: enAiAssistant,
   },
   te: {
     common: teCommon,
@@ -56,6 +59,7 @@ const catalogs = {
     share: teShare,
     speech: teSpeech,
     admin: teAdmin,
+    aiAssistant: teAiAssistant,
   },
 } as const
 

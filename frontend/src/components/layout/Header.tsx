@@ -17,6 +17,7 @@ const navItems = [
   { to: '/shorts', key: 'navigation.shorts' as const, icon: 'fa-play' },
   { to: '/news', key: 'navigation.news' as const, icon: 'fa-newspaper' },
   { to: '/blogs', key: 'navigation.blogs' as const, icon: 'fa-pen-nib' },
+  { to: '/ai-assistant', key: 'navigation.aiAssistant' as const, icon: 'fa-scale-balanced' },
 ]
 
 export function Header() {

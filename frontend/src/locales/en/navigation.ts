@@ -12,4 +12,5 @@ export const navigation = {
   profile: 'Profile',
   bookmarks: 'Bookmarks',
   admin: 'Admin',
+  aiAssistant: 'AI Legal Assistant',
 } as const

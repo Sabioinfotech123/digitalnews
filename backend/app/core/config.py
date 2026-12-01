@@ -50,6 +50,36 @@ class Settings(BaseSettings):
     openai_api_key: str = ""
     openai_model: str = "gpt-4o-mini"
 
+    # Company RAG database settings (PostgreSQL 16.15 + pgvector on EC2)
+    rag_db_host: str = "127.0.0.1"
+    rag_db_port: int = 55433
+    rag_db_name: str = "company_rag"
+    rag_db_user: str = "rag_developer_readonly"
+    rag_db_password: str = ""
+    rag_db_schema: str = "rag"
+    rag_db_sslmode: str = "prefer"
+    rag_db_connect_timeout: int = 10
+    rag_expected_embedding_dimension: int = 384
+    rag_embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
+    rag_default_top_k: int = 5
+    rag_max_top_k: int = 50
+
+    # RAG Retrieval Mode and Lexical Search Settings
+    rag_retrieval_mode: str = "disabled"  # Options: 'lexical_ilike' | 'legacy_vector_diagnostic' | 'disabled'
+    rag_lexical_timeout_seconds: float = 4.0
+    rag_max_lexical_results: int = 5
+    rag_max_query_length: int = 500
+    rag_lexical_cache_size: int = 100
+    rag_lexical_cache_ttl_seconds: int = 300
+
+    # RAG Legal AI Assistant LLM Settings
+    rag_llm_provider: str = "gemini"  # Options: 'gemini' | 'openai'
+    rag_llm_temperature: float = 0.1
+    rag_llm_timeout_seconds: float = 15.0
+    rag_llm_max_output_tokens: int = 1024
+    rag_gemini_api_key: str = ""
+    rag_gemini_model: str = "gemini-3.5-flash-lite"
+
     @property
     def cors_origin_list(self) -> list[str]:
         return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]

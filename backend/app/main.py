@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.router import api_router
 from app.core.config import get_settings
 from app.core.database import SessionLocal
+from app.core.rag_database import rag_db_manager
 from app.models import Category, News, Tag, User  # noqa: F401 — model registry
 from app.services.auth_service import AuthService
 
@@ -30,6 +31,7 @@ async def lifespan(_app: FastAPI):
     # Admin is created from env on first boot if missing.
     bootstrap_admin()
     yield
+    rag_db_manager.close()
 
 
 app = FastAPI(

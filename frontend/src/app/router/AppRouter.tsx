@@ -34,6 +34,7 @@ import {
 } from '@/pages/admin/AdminVideoFormPage'
 import { AdminShortsPage } from '@/pages/admin/AdminShortsPage'
 import { AdminVideosPage } from '@/pages/admin/AdminVideosPage'
+import { AIAssistantPage } from '@/pages/public/AIAssistantPage'
 import { BlogDetailPage } from '@/pages/public/BlogDetailPage'
 import { BookmarksPage } from '@/pages/public/BookmarksPage'
 import { BlogsPage } from '@/pages/public/BlogsPage'
@@ -87,6 +88,7 @@ export function AppRouter() {
       <Route path="/news/:slug" element={<PublicPage><NewsDetailPage /></PublicPage>} />
       <Route path="/blogs" element={<PublicPage><BlogsPage /></PublicPage>} />
       <Route path="/blogs/:slug" element={<PublicPage><BlogDetailPage /></PublicPage>} />
+      <Route path="/ai-assistant" element={<PublicPage><AIAssistantPage /></PublicPage>} />
       <Route path="/search" element={<PublicPage><SearchPage /></PublicPage>} />
       <Route path="/feedback" element={<PublicPage><FeedbackPage /></PublicPage>} />
       <Route path="/bookmarks" element={<PublicPage><BookmarksPage /></PublicPage>} />

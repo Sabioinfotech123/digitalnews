@@ -11,6 +11,7 @@ from app.api.v1 import (
     local_news,
     media,
     news,
+    rag,
     read_aloud,
     site_settings,
     taxonomy,
@@ -34,3 +35,4 @@ api_router.include_router(site_settings.router)
 api_router.include_router(taxonomy.router)
 api_router.include_router(media.router)
 api_router.include_router(feedback.router)
+api_router.include_router(rag.router)
